@@ -458,6 +458,14 @@ section h2 {
     font-size: 2rem;
     font-weight: 600;
     margin: 0 auto 1.5rem;
+    overflow: hidden;
+}
+
+.coach-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .coach-card h3 {
