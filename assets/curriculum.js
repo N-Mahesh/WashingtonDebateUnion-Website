@@ -355,6 +355,33 @@ const CURRICULUM = [
         ]
       },
       {
+        title: "The seven voices",
+        about: "Seven ways to sound, when to use each one, and how to switch between them.",
+        lessons: [
+          {
+            title: "Meet the voices",
+            items: [
+              { type: "article", page: "the-seven-voices", title: "The seven voices", time: "3 min" },
+              { type: "practice", page: "which-voice", title: "Which voice is it?", time: "7 questions" }
+            ]
+          },
+          {
+            title: "Use them in a speech",
+            items: [
+              { type: "article", page: "switching-voices", title: "Switching voices", time: "3 min" },
+              { type: "practice", page: "plan-your-voices", title: "Plan your voices", time: "Writing" },
+              { type: "practice", page: "seven-ways", title: "One sentence, seven ways", time: "Out loud" }
+            ]
+          },
+          {
+            title: "Check yourself",
+            items: [
+              { type: "quiz", page: "quiz-voices", title: "Quiz: the seven voices", time: "8 questions" }
+            ]
+          }
+        ]
+      },
+      {
         title: "Getting better",
         about: "What to read, how to practice, and a place to do it.",
         lessons: [

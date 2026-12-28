@@ -16,11 +16,13 @@ So to change the live site, you change the files, then send the change to GitHub
 |---|---|
 | `index.html`, `about.html`, `glossary.html` | The main pages |
 | `ld/` and `extemp/` | One file for each lesson, article, practice set and quiz |
+| `drills/` | The drill pages: sources, verbs, sources with verbs, and voices |
 | `video/` | The videos, their captions (`.vtt`) and their cover pictures (`.jpg`) |
 | `audio/` | The two recordings for "Listen and flow" |
 | `assets/curriculum.js` | The table of contents. The menus and Next buttons are built from it. |
 | `assets/site.css` | Colors, type and spacing |
 | `assets/questions.js`, `assets/topics.js` | The extemp questions and LD topics that get drawn at random |
+| `assets/drills-data.js` | Everything the drills use: news sources, verbs, the seven voices and the speeches to read out loud |
 | `_redirects` | Sends links to the old pages to the new ones |
 | `ld-101.html`, `extemp-101.html` and the others like them, `styles.css`, `script.js` | The old site. Nothing links to these pages anymore, and `_redirects` sends anyone who opens one to the new page. |
 
@@ -31,6 +33,8 @@ So to change the live site, you change the files, then send the change to GitHub
 **Change a practice question.** Open the page in `ld/` or `extemp/`. The questions are listed near the bottom. `answer: 0` means the first option is right, `answer: 1` means the second, and so on. The site mixes up the order by itself, unless the question says `keep: true`.
 
 **Add a page.** Copy a page of the same kind, give it a new name, and change what's in it, including the `data-page` near the top, which has to match the file's name. Then add a line for it in `assets/curriculum.js` where you want it to show up.
+
+**Change the drills.** Open `assets/drills-data.js`. It has the list of news sources, the verbs with their example endings, the practice speeches, and the voice that goes with each passage. You can add to any of them.
 
 **Add a video.** Put the `.mp4` in `video/`, copy a video page, and change the file names in it. If you don't have captions or a cover picture, delete those parts.
 
