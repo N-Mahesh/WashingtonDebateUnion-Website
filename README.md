@@ -1,109 +1,43 @@
-# Washington Debate Union (WaDeSu)
+# The Washington Debate Union site
 
-A comprehensive website for high school debaters, offering structured curriculum and coaching for Lincoln-Douglas Debate and Extemporaneous Speaking.
+Two courses, Lincoln-Douglas debate and extemp. Everything is plain web pages, so there's nothing to install. Double-click `index.html` to look at the site on your own computer.
 
-## 🎯 About
+## How it gets to wadebate.org
 
-Washington Debate Union is built by high schoolers, for high schoolers. We provide free, accessible curriculum to help students succeed in competitive speech and debate.
+1. **This folder** holds the website's files.
+2. **GitHub** keeps an online copy of the folder and remembers every change. The project is called `WashingtonDebateUnion-Website`, and it belongs to Mahesh's account (`N-Mahesh`).
+3. **Netlify** watches that project. When the files on GitHub change, Netlify copies them to wadebate.org about a minute later.
 
-## 📁 Project Structure
+So to change the live site, you change the files, then send the change to GitHub with GitHub Desktop: write a short summary, press **Commit to main**, then **Push origin**. If GitHub Desktop shows **Pull origin** first, press that before you start, so you have everyone else's changes.
 
-```
-WaDeSu/
-├── index.html              # Landing page
-├── about.html              # About page with coach bios
-├── ld-curriculum.html      # Lincoln-Douglas curriculum overview
-├── extemp-curriculum.html  # Extemp curriculum overview
-├── ld-101.html            # LD Lesson 101 (Introduction)
-├── ld-102.html            # LD Lesson 102 (Values & Criteria)
-├── ld-103.html            # LD Lesson 103 (Case Construction)
-├── ld-201.html            # LD Lesson 201 (Cross-Examination) - Placeholder
-├── ld-202.html            # LD Lesson 202 (Framework Debate) - Placeholder
-├── ld-203.html            # LD Lesson 203 (Rebuttal Techniques) - Placeholder
-├── ld-301.html            # LD Lesson 301 (Advanced Framework) - Placeholder
-├── ld-302.html            # LD Lesson 302 (Crystallization) - Placeholder
-├── ld-303.html            # LD Lesson 303 (Tournament Strategy) - Placeholder
-├── extemp-101.html        # Extemp Lesson 101 (Introduction)
-├── extemp-102.html        # Extemp Lesson 102 (Research & Filing)
-├── extemp-103.html        # Extemp Lesson 103 (Speech Structure)
-├── extemp-201.html        # Extemp Lesson 201+ - Placeholders
-├── extemp-202.html
-├── extemp-203.html
-├── extemp-301.html
-├── extemp-302.html
-├── extemp-303.html
-├── styles.css             # Complete styling system
-├── script.js              # Interactive functionality
-└── README.md              # This file
-```
+## What's in the folder
 
-## 🎨 Design Philosophy
+| | |
+|---|---|
+| `index.html`, `about.html`, `glossary.html` | The main pages |
+| `ld/` and `extemp/` | One file for each lesson, article, practice set and quiz |
+| `video/` | The videos, their captions (`.vtt`) and their cover pictures (`.jpg`) |
+| `audio/` | The two recordings for "Listen and flow" |
+| `assets/curriculum.js` | The table of contents. The menus and Next buttons are built from it. |
+| `assets/site.css` | Colors, type and spacing |
+| `assets/questions.js`, `assets/topics.js` | The extemp questions and LD topics that get drawn at random |
+| `_redirects` | Sends links to the old pages to the new ones |
+| `ld-101.html`, `extemp-101.html` and the others like them, `styles.css`, `script.js` | The old site. Nothing links to these pages anymore, and `_redirects` sends anyone who opens one to the new page. |
 
-The website features a clean, professional design that:
-- Avoids overuse of gradients
-- Uses a sophisticated color palette (blues and neutrals)
-- Prioritizes readability and usability
-- Reflects the serious, academic nature of debate
-- Remains approachable for high school students
+## Common jobs
 
-## 🚀 Getting Started
+**Fix a typo.** Open the page's file in any text editor, find the sentence, change it, save.
 
-Simply open `index.html` in any modern web browser to view the website. No build process or server required!
+**Change a practice question.** Open the page in `ld/` or `extemp/`. The questions are listed near the bottom. `answer: 0` means the first option is right, `answer: 1` means the second, and so on. The site mixes up the order by itself, unless the question says `keep: true`.
 
-## ✨ Features
+**Add a page.** Copy a page of the same kind, give it a new name, and change what's in it, including the `data-page` near the top, which has to match the file's name. Then add a line for it in `assets/curriculum.js` where you want it to show up.
 
-- **Responsive Design**: Works on desktop, tablet, and mobile
-- **Structured Curriculum**: Clear learning paths for both LD and Extemp
-- **Comprehensive Lessons**: Detailed content with examples and practice exercises
-- **Interactive Elements**: Smooth scrolling, animations, and progress tracking
-- **Mobile-Friendly Navigation**: Hamburger menu for small screens
-- **Print-Friendly**: Lesson pages can be printed for offline study
+**Add a video.** Put the `.mp4` in `video/`, copy a video page, and change the file names in it. If you don't have captions or a cover picture, delete those parts.
 
-## 📚 Curriculum Structure
+**Play a video from YouTube instead.** In `assets/curriculum.js`, find `YOUTUBE` at the bottom and paste the video's ID next to its name. The ID is the part after `watch?v=`. This is worth doing if the site gets popular: videos in the `video/` folder count toward Netlify's monthly traffic limit, and videos on YouTube don't. The downside is that a lot of schools block YouTube.
 
-### Lincoln-Douglas Debate
-- **Foundation Track**: LD 101-103 (Basics and case construction)
-- **Skills Track**: LD 201-203 (Cross-ex, framework, rebuttals)
-- **Advanced Track**: LD 301-303 (Advanced strategy and tournament prep)
+**Update the examples.** Some articles use real numbers from December 2026. They're marked with the date and have links to their sources. It's worth replacing them once a year. The rules come from the NSDA's 2026–27 manual and Washington's 2025–26 regulations, so check those each fall too.
 
-### Extemporaneous Speaking
-- **Foundation Track**: Extemp 101-103 (Basics and structure)
-- **Skills Track**: Extemp 201-203 (Analysis and delivery)
-- **Advanced Track**: Extemp 301-303 (Advanced techniques)
+## Credits
 
-## 👥 Coaches
-
-- **Fred Coddon** - Lincoln-Douglas specialist
-- **Andrew Ma** - LD and Extemp expert
-- **Ruike Pan** - Extemporaneous Speaking specialist
-
-## 🛠️ Technical Details
-
-- **Pure HTML/CSS/JS**: No frameworks or dependencies
-- **Modern CSS**: CSS variables, Grid, Flexbox
-- **Vanilla JavaScript**: No jQuery or other libraries needed
-- **Accessible**: Semantic HTML and ARIA-friendly
-- **SEO-Friendly**: Proper meta tags and structure
-
-## 📝 Future Development
-
-Placeholder pages exist for lessons 201-303 in both events. These will be developed with full content similar to the foundation lessons.
-
-## 💡 For Developers
-
-The code includes:
-- Mobile-responsive navigation
-- Scroll-based animations
-- Progress tracking for lesson pages
-- Smooth scrolling
-- Print-optimized styles
-- Easter eggs for curious developers 😉
-
-## 📄 License
-
-Built for educational purposes. Free to use and modify.
-
----
-
-**Built by high schoolers, for high schoolers.**
-Washington Debate Union © 2025
+The typeface is Libre Franklin, which is free to use (`assets/fonts/LICENSE.txt`).

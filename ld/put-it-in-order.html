@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Put the round in order | Washington Debate Union</title>
+  <meta name="description" content="You should be able to do this from memory before your first round.">
+  <meta property="og:title" content="Put the round in order">
+  <meta property="og:description" content="You should be able to do this from memory before your first round.">
+  <meta property="og:image" content="https://wadebate.org/assets/share.png">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-course="ld" data-page="put-it-in-order" data-section="ld">
+
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <a class="name" href="../index.html">Washington Debate Union</a>
+    <nav aria-label="Main">
+      <a href="../ld/index.html" data-section="ld">Lincoln-Douglas</a>
+      <a href="../extemp/index.html" data-section="extemp">Extemp</a>
+      <a href="../glossary.html" data-section="glossary">Glossary</a>
+      <a href="../about.html" data-section="about">About</a>
+    </nav>
+  </header>
+
+  <div class="lesson">
+    <aside class="side" id="side" aria-label="This unit"></aside>
+
+    <main class="main read" id="main">
+      <h1>Put the round in order</h1>
+      <p>You should be able to do this from memory before your first round.</p>
+      <div id="practice"></div>
+    </main>
+  </div>
+
+
+  <footer class="foot">Washington Debate Union. Made by students, for anyone starting out.</footer>
+
+  <script src="../assets/curriculum.js"></script>
+  <script src="../assets/site.js"></script>
+
+  <script>
+  window.PRACTICE = [
+    {
+      type: "order",
+      ask: "Put the round in order. Tap the first thing that happens, then the next.",
+      items: [
+        "1AC",
+        "Negative questions the affirmative",
+        "1NC and 1NR",
+        "Affirmative questions the negative",
+        "1AR",
+        "2NR",
+        "2AR"
+      ],
+      why: "The affirmative starts and finishes. Each case is followed by cross-ex, and then the three rebuttals alternate."
+    },
+    {
+      type: "fill",
+      ask: "How long is each one?",
+      unit: "min",
+      fields: [
+        { label: "1AC", side: "aff", answer: 6 },
+        { label: "Cross-ex", side: "neg", answer: 3 },
+        { label: "1NC and 1NR", side: "neg", answer: 7 },
+        { label: "Cross-ex", side: "aff", answer: 3 },
+        { label: "1AR", side: "aff", answer: 4 },
+        { label: "2NR", side: "neg", answer: 6 },
+        { label: "2AR", side: "aff", answer: 3 }
+      ],
+      why: "6, 3, 7, 3, 4, 6, 3. Say it a few times and it sticks."
+    },
+    {
+      ask: "The 1AC just ended. Who asks questions now?",
+      options: ["The affirmative", "The negative", "The judge", "Both, taking turns"],
+      answer: 1,
+      why: "You question the person who just spoke. In LD only one side asks at a time."
+    },
+    {
+      ask: "You’re affirmative. You used 2 minutes and 30 seconds of prep before the 1AR. How much is left for the 2AR?",
+      options: ["1 minute 30 seconds", "2 minutes 30 seconds", "4 minutes", "None"],
+      answer: 0,
+      keep: true,
+      why: "You get 4 minutes for the whole round. Once it’s used, it’s gone."
+    },
+    {
+      ask: "Your negative case takes six minutes to read. What’s the problem?",
+      options: [
+        "The negative isn’t allowed to read a case.",
+        "You only have one minute left to answer the affirmative’s whole case.",
+        "The judge will stop you at three and a half minutes.",
+        "There’s no problem, because you get seven minutes."
+      ],
+      answer: 1,
+      why: "The seven minutes have to hold your case and your answers. Keep the case under four."
+    },
+    {
+      ask: "What does the R in 1AR stand for?",
+      options: ["Round", "Resolution", "Rebuttal", "Reading"],
+      answer: 2,
+      why: "First affirmative rebuttal. The C in 1AC stands for constructive."
+    }
+  ];
+  </script>
+  <script src="../assets/practice.js"></script>
+</body>
+</html>

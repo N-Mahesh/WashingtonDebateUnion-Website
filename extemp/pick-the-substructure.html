@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick the substructure | Washington Debate Union</title>
+  <meta name="description" content="Find the pattern in a point, then choose one for a question.">
+  <meta property="og:title" content="Pick the substructure">
+  <meta property="og:description" content="Find the pattern in a point, then choose one for a question.">
+  <meta property="og:image" content="https://wadebate.org/assets/share.png">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-course="extemp" data-page="pick-the-substructure" data-section="extemp">
+
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="top">
+    <a class="name" href="../index.html">Washington Debate Union</a>
+    <nav aria-label="Main">
+      <a href="../ld/index.html" data-section="ld">Lincoln-Douglas</a>
+      <a href="../extemp/index.html" data-section="extemp">Extemp</a>
+      <a href="../glossary.html" data-section="glossary">Glossary</a>
+      <a href="../about.html" data-section="about">About</a>
+    </nav>
+  </header>
+
+  <div class="lesson">
+    <aside class="side" id="side" aria-label="This unit"></aside>
+
+    <main class="main read" id="main">
+      <h1>Pick the substructure</h1>
+      <p>Find the pattern in a point, then choose one for a question.</p>
+      <div id="practice"></div>
+    </main>
+  </div>
+
+
+  <footer class="foot">Washington Debate Union. Made by students, for anyone starting out.</footer>
+
+  <script src="../assets/curriculum.js"></script>
+  <script src="../assets/site.js"></script>
+
+  <script>
+  window.PRACTICE = [
+    {
+      ask: "Which pattern is this point using?",
+      given: [
+        "“Ten years ago, almost nobody owned an electric car. Today, you see them on every street. Within ten years, they’ll outsell gas cars.”"
+      ],
+      options: [
+        "Problem, cause, impact",
+        "Past, present, future",
+        "Problem, solution, result",
+        "Claim, reason, example"
+      ],
+      answer: 1,
+      why: "Ten years ago, today, within ten years. (The claims are made up for practice, so don’t cite them.)"
+    },
+    {
+      ask: "And this one?",
+      given: "“Schools can’t find enough teachers. If states paid student teachers for their training, more people could afford to finish it. Then there would be a teacher in every classroom.”",
+      options: [
+        "Problem, cause, impact",
+        "Past, present, future",
+        "Problem, solution, result",
+        "Claim, reason, example"
+      ],
+      answer: 2,
+      why: "It names a problem, offers a fix, and says what would change."
+    },
+    {
+      type: "sort",
+      ask: "This point uses problem, cause, impact. Label each sentence.",
+      groups: ["Problem", "Cause", "Impact"],
+      items: [
+        { text: "Rents went up while the number of low-cost apartments went down.", group: 1 },
+        {
+          text: "People cut back on food and medicine, because rent is the one bill they can’t skip.",
+          group: 2
+        },
+        {
+          text: "About half of all renters spend more than 30 percent of their income on housing.",
+          group: 0
+        }
+      ]
+    },
+    {
+      ask: "Your question is “Will Africa’s young population be an economic advantage?” Which pattern fits best?",
+      options: ["Problem, solution, result", "Past, present, future", "Problem, cause, impact"],
+      answer: 1,
+      keep: true,
+      why: "“Will” asks where things are headed, so show the direction."
+    },
+    {
+      ask: "Your question is “How can the United States reduce gun deaths?” Which pattern fits best?",
+      options: ["Problem, solution, result", "Past, present, future", "Problem, cause, impact"],
+      answer: 0,
+      keep: true,
+      why: "“How can” asks for a plan. Every point needs a solution in it."
+    },
+    {
+      ask: "You’ve never given a full seven-minute speech. Should you work on substructure this week?",
+      options: [
+        "Yes. It’s the most important part.",
+        "Not yet. Get through a few full speeches first.",
+        "Yes, and use a different pattern in each point.",
+        "No. Judges don’t care about organization."
+      ],
+      answer: 1,
+      why: "Andrew’s advice is to practice for a week or two first, so you don’t have too much to think about at once."
+    }
+  ];
+  </script>
+  <script src="../assets/practice.js"></script>
+</body>
+</html>
