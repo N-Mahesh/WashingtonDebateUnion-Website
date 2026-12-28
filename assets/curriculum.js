@@ -397,6 +397,7 @@ const CURRICULUM = [
             title: "Practice",
             items: [
               { type: "video", page: "go-practice", title: "Go give a speech", time: "1 min" },
+              { type: "article", page: "weekly-questions", title: "Weekly questions", time: "2 min" },
               { type: "tool", page: "practice-speech", title: "Practice speech", time: "Tool" }
             ]
           }
