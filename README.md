@@ -5,8 +5,8 @@ Two courses, Lincoln-Douglas debate and extemp. Everything is plain web pages, s
 ## How it gets to wadebate.org
 
 1. **This folder** holds the website's files.
-2. **GitHub** keeps an online copy of the folder and remembers every change. The project is called `WashingtonDebateUnion-Website`, and it belongs to Mahesh's account (`N-Mahesh`).
-3. **Netlify** watches that project. When the files on GitHub change, Netlify copies them to wadebate.org about a minute later.
+2. **GitHub** keeps an online copy of the folder and remembers every change. The project is called `WashingtonDebateUnion-Website`, and it belongs to Nikhil's account (`N-Mahesh`).
+3. **Netlify** watches that project. When the files on GitHub change, Netlify copies them to wadebate.org a few minutes later. If that doesn't happen, ask Nikhil to check the Deploys page in Netlify.
 
 So to change the live site, you change the files, then send the change to GitHub with GitHub Desktop: write a short summary, press **Commit to main**, then **Push origin**. If GitHub Desktop shows **Pull origin** first, press that before you start, so you have everyone else's changes.
 
